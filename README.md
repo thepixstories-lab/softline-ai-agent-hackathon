@@ -191,6 +191,7 @@ python scripts/import_products_to_supabase.py --csv output/test_products.csv --d
 
 ---
 
-## Диалоговый сценарий RoboVoice V3 (`scenarios/`)
+## Диалоговые сценарии RoboVoice V3 (`scenarios/`)
 
 - `scenarios/SCENARIO-002.json` — экспорт переработанного диалогового сценария для **ROBIN RoboVoice V3** (`scriptv3`): 25 нод, 59 связей, 28 интентов, маршрутизация по 8 намерениям (включая раздельные ветки `PROCUREMENT` и `COMMERCIAL`), обработка тишины/ошибок (`NodeEventNoTransition`, `NodeEventMaxCycles`) и задел под подключение БЗ и MCP PostgreSQL.
+- `scenarios/SCENARIO-003.json` — третья версия диалогового сценария для **ROBIN RoboVoice V3** (`scriptv3`).
