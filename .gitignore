@@ -1,0 +1,29 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Generated data, feeds, dumps, and logs
+*.xml
+!catalog-import/examples/synthetic-feed.xml
+*.csv
+*.sql.gz
+*.dump
+*.bak
+output/
+logs/
+*.log

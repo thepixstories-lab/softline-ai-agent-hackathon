@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "softline-catalog-import"
+version = "0.1.0"
+description = "Streaming XML-to-CSV converter and PostgreSQL catalog importer"
+requires-python = ">=3.11"
+dependencies = [
+    "psycopg[binary]>=3.1",
+]
+
+[tool.setuptools]
+py-modules = ["convert", "export_csv", "import_products_to_supabase", "verify_supabase_import"]
+package-dir = {"" = "scripts"}
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts"]
+testpaths = ["tests"]

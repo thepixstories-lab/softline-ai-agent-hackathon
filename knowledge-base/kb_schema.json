@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Softline Knowledge Base Record (KB-004)",
+  "type": "object",
+  "required": [
+    "id",
+    "topic",
+    "subtopic",
+    "product",
+    "audience",
+    "retrieval_scope",
+    "title",
+    "user_question",
+    "content",
+    "prerequisites",
+    "steps",
+    "conditions",
+    "exceptions",
+    "source_url",
+    "source_title",
+    "source_heading",
+    "source_extracted_at",
+    "verification_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^KB-[A-Z]+-[0-9]{3,}$"
+    },
+    "topic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subtopic": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "user_question": {
+      "type": "string",
+      "minLength": 1
+    },
+    "content": {
+      "type": "string",
+      "minLength": 10
+    },
+    "prerequisites": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "steps": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "conditions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "exceptions": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "source_title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_heading": {
+      "type": "string"
+    },
+    "source_extracted_at": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["verified_source", "needs_business_review", "partial"]
+    },
+    "product": {
+      "type": "string",
+      "enum": [
+        "softline_store",
+        "softline_id",
+        "softline_lk",
+        "softline_subscriptions",
+        "softline_checkout",
+        "softline_payments",
+        "allsoft",
+        "softline_help_center"
+      ]
+    },
+    "audience": {
+      "type": "string",
+      "enum": ["customer", "partner", "technical", "product_operation", "navigation"]
+    },
+    "retrieval_scope": {
+      "type": "string",
+      "enum": [
+        "customer_default",
+        "checkout_payments_context",
+        "allsoft_context",
+        "product_operation_context",
+        "excluded_navigation"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

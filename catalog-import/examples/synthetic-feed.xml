@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-11-25 14:12">
+  <shop>
+    <name>Example Softline Store</name>
+    <currencies><currency id="RUR" rate="1" /></currencies>
+    <categories>
+      <category id="8">Программное обеспечение</category>
+      <category id="6" parentId="8">Распознавание текста</category>
+    </categories>
+    <offers>
+      <offer id="1001" group_id="500" available="true">
+        <name>Пример продукта — редакция для бизнеса</name>
+        <vendor>Примерный производитель</vendor>
+        <vendorCode>SKU-1001</vendorCode>
+        <url>https://example.invalid/product/1001</url>
+        <price>12500.00</price>
+        <oldprice>15000.00</oldprice>
+        <currencyId>RUR</currencyId>
+        <categoryId>6</categoryId>
+        <picture>https://example.invalid/image.png</picture>
+        <delivery>true</delivery>
+        <pickup>false</pickup>
+        <description>Описание с кириллицей, переносом строки и символом &amp;.</description>
+        <sales_notes>Минимальная покупка — 1 лицензия.</sales_notes>
+        <param name="Версия">2026</param>
+        <param name="Тип лицензии">Подписка</param>
+        <param name="Язык интерфейса">Русский</param>
+        <param name="Язык интерфейса">Английский</param>
+      </offer>
+      <offer id="1002" group_id="500" available="false">
+        <name>Пример продукта — образовательная редакция</name>
+        <vendor>Примерный производитель</vendor>
+        <vendorCode></vendorCode>
+        <url>https://example.invalid/product/1002</url>
+        <price>0.00</price>
+        <currencyId>RUR</currencyId>
+        <categoryId>6</categoryId>
+        <delivery>false</delivery>
+        <pickup>false</pickup>
+        <description></description>
+        <param name="Тип лицензии">Полная версия</param>
+        <param name="Тип организации">Образовательная</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

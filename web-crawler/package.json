@@ -1,0 +1,17 @@
+{
+  "name": "softline-site-crawler",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Crawler for the approved Softline public help center and the single delivery information page.",
+  "engines": {
+    "node": ">=20.18.1"
+  },
+  "scripts": {
+    "start": "node softline_site_crawler.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cheerio": "1.1.2"
+  }
+}

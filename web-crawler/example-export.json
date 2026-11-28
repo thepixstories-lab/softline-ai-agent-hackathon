@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "export_date": "2026-11-26T00:00:00.000Z",
+    "total_pages": 1,
+    "successful_pages": 1,
+    "failed_pages": 0,
+    "pending_pages": 0,
+    "truncated": false,
+    "sources": ["delivery"]
+  },
+  "pages": [
+    {
+      "url": "https://store.softline.ru/delivery_info/",
+      "canonical_url": "https://store.softline.ru/delivery_info/",
+      "title": "Пример заголовка страницы",
+      "description": null,
+      "headings": [
+        { "level": 1, "text": "Информация об оплате и доставке" },
+        { "level": 2, "text": "Доставка программного обеспечения и оборудования" }
+      ],
+      "content": "Пример извлечённого текста. Это пример структуры, а не результат фактической выгрузки.",
+      "lists": [
+        { "type": "ul", "items": ["Доставка курьерской службой", "Доставка до пункта самовывоза"] }
+      ],
+      "tables": [
+        { "rows": [["Зона доставки", "Стоимость доставки"], ["По Москве в пределах МКАД", "590"]] }
+      ],
+      "breadcrumbs": [
+        { "text": "Интернет-магазин", "url": "https://store.softline.ru/" },
+        { "text": "Оплата и доставка", "url": null }
+      ],
+      "internal_links": [],
+      "json_ld": [],
+      "page_type": "delivery_info",
+      "source": "delivery_info",
+      "extracted_at": "2026-11-26T00:00:00.000Z",
+      "status": "success",
+      "http_status": 200,
+      "attempts": 1,
+      "error": null
+    }
+  ]
+}
